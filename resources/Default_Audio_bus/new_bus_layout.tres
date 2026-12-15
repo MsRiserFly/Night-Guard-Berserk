@@ -1,0 +1,32 @@
+[gd_resource type="AudioBusLayout" format=3 uid="uid://dn5taokerfv5l"]
+
+[sub_resource type="AudioEffectHighShelfFilter" id="AudioEffectHighShelfFilter_ptimg"]
+resource_name = "HighShelfFilter"
+
+[sub_resource type="AudioEffectHighShelfFilter" id="AudioEffectHighShelfFilter_j3pel"]
+resource_name = "HighShelfFilter"
+
+[resource]
+bus/0/bypass_fx = true
+bus/0/effect/0/effect = SubResource("AudioEffectHighShelfFilter_ptimg")
+bus/0/effect/0/enabled = true
+bus/1/name = &"Music"
+bus/1/solo = false
+bus/1/mute = false
+bus/1/bypass_fx = false
+bus/1/volume_db = -2.1614056
+bus/1/send = &"Master"
+bus/1/effect/0/effect = SubResource("AudioEffectHighShelfFilter_j3pel")
+bus/1/effect/0/enabled = true
+bus/2/name = &"Sfx"
+bus/2/solo = false
+bus/2/mute = false
+bus/2/bypass_fx = false
+bus/2/volume_db = 0.0
+bus/2/send = &"Master"
+bus/3/name = &"Voice"
+bus/3/solo = false
+bus/3/mute = false
+bus/3/bypass_fx = false
+bus/3/volume_db = 0.0
+bus/3/send = &"Master"

@@ -1,0 +1,24 @@
+[gd_resource type="Environment" format=3 uid="uid://dajyg31ia75ok"]
+
+[sub_resource type="Gradient" id="Gradient_2sddr"]
+colors = PackedColorArray(0.11718122, 0.14099696, 0.1558592, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_pyrdr"]
+noise_type = 5
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_j7gpn"]
+noise = SubResource("FastNoiseLite_pyrdr")
+color_ramp = SubResource("Gradient_2sddr")
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_pyrdr"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+sky_cover = SubResource("NoiseTexture2D_j7gpn")
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_2sddr"]
+sky_material = SubResource("ProceduralSkyMaterial_pyrdr")
+
+[resource]
+background_mode = 2
+sky = SubResource("Sky_2sddr")
+tonemap_mode = 2

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://yieah6qp0cr3"]
+
+[ext_resource type="PackedScene" uid="uid://dvjk053up68qu" path="res://asset/Map3D/basicalphamap.glb" id="1_mslvv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mslvv"]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.34901962)
+
+[node name="basicalphamap" unique_id=2042700449 instance=ExtResource("1_mslvv")]
+
+[node name="Plane" parent="." index="0" unique_id=75680509]
+surface_material_override/0 = SubResource("StandardMaterial3D_mslvv")

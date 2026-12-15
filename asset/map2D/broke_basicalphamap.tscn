@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cr5oq2403d080"]
+
+[ext_resource type="PackedScene" uid="uid://dvjk053up68qu" path="res://asset/Map3D/basicalphamap.glb" id="1_158mj"]
+
+[node name="nogood" unique_id=1888875455 instance=ExtResource("1_158mj")]

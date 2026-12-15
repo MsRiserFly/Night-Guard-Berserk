@@ -1,0 +1,22 @@
+[gd_resource type="Environment" format=3 uid="uid://cesky1howu3i0"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_wew3q"]
+noise_type = 5
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_2anhi"]
+noise = SubResource("FastNoiseLite_wew3q")
+seamless = true
+seamless_blend_skirt = 1.0
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sxi3l"]
+sky_cover = SubResource("NoiseTexture2D_2anhi")
+sky_cover_modulate = Color(0.53288215, 0.45082557, 0.20920005, 1)
+use_debanding = false
+energy_multiplier = 0.0
+
+[sub_resource type="Sky" id="Sky_63nh3"]
+sky_material = SubResource("ProceduralSkyMaterial_sxi3l")
+
+[resource]
+background_mode = 2
+sky = SubResource("Sky_63nh3")
