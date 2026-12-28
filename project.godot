@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="fnaf"
+config/name="Night Guard Berserk"
 run/main_scene="uid://ben4x3cejoey2"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 boot_splash/show_image=false
